@@ -38,6 +38,8 @@ dl{margin:16px 0 0}dl div{display:grid;grid-template-columns:minmax(105px,29%) m
 @media(max-width:900px){.grid{grid-template-columns:minmax(0,1fr);gap:32px;padding:26px 0 53px}.grid.wrap{max-width:730px}.rail{position:static;max-height:none;overflow:visible;background:var(--soft);padding:15px 11px;border-radius:15px}.rail>p{margin:0 0 4px}.rail div{display:grid;grid-template-columns:1fr 1fr}.rail a{min-height:44px;gap:7px}.rail a:hover{background:#e8ebf7}.art{width:22%}}
 @media(max-width:640px){.wrap{width:89%}.bar{justify-content:center;gap:12px;padding:15px 0 12px}.brand{font-size:18px}.brand img{width:41px;height:41px}nav{width:100%;gap:3px}nav a{flex:1;text-align:center;padding:10px 4px}.intro{padding:26px 0 30px}.art{display:none}.lead,h1{max-width:none}.kicker{font-size:11px}.tags span+span{border:0;padding:0;width:100%}.tags{font-size:13px;gap:6px 10px}.rail{padding:13px 8px}.rail a{padding:8px 6px;font-size:14px}.rail span{display:none}.box{padding:16px}.grid{padding-top:22px;gap:27px}th,td{font-size:14px;padding:10px 7px}article>section+section{padding-top:24px;margin-top:25px}dl div{display:block}dd{margin-top:4px}body{font-size:16px}.bottom div{gap:4px 14px}.bottom p{width:100%}}
 @media print{body{font-size:11pt}nav,.rail,.art,.brand img,.skip,footer,.kicker:before{display:none}.grid{display:block;padding:18px 0}.wrap{width:100%}header,.box,.action{background:white!important}header *,a,.tags,.tags strong,.action{color:black!important}.intro,.bar{padding:5px 0}.lead,h1{max-width:none}h1{font-size:26pt}h2{font-size:17pt}h3{font-size:14pt}h2,h3{break-after:avoid}.box,tr{break-inside:avoid}a{text-decoration:underline}article>section+section{margin-top:15px;padding-top:15px}}
+.operator-details dd{overflow-wrap:anywhere;line-height:1.55}.operator-details dt{line-height:1.5}
+@media(max-width:640px){.operator-details div{grid-template-columns:1fr;gap:3px}}
 </style>
 </head>
 <body id="top">
@@ -48,12 +50,12 @@ dl{margin:16px 0 0}dl div{display:grid;grid-template-columns:minmax(105px,29%) m
 <div class="kicker">Swipe Games</div>
 <h1>Privacy Policy</h1>
 <p class="lead">How your guest account, public profile, matches and purchases work, what other players see and how to delete your account.</p>
-<div class="tags"><strong>18+</strong><span>Higher local age limits apply</span><span>Effective 20 December 2026</span></div>
+<div class="tags"><strong>18+</strong><span>Higher local age limits apply</span><span>Effective 20 December 2026 · Revision 2</span></div>
 </div></div></header>
 <main class="wrap grid"><aside class="rail" aria-label="Contents"><p>On this page</p><div>
 <a href="#operator"><span aria-hidden="true">01</span>Who we are</a>
 <a href="#account"><span aria-hidden="true">02</span>Account & profile</a>
-<a href="#records"><span aria-hidden="true">03</span>Game & purchase data</a>
+<a href="#records"><span aria-hidden="true">03</span>Game, region &amp; purchases</a>
 <a href="#ads"><span aria-hidden="true">04</span>Ads & analytics</a>
 <a href="#purposes"><span aria-hidden="true">05</span>Reasons for use</a>
 <a href="#providers"><span aria-hidden="true">06</span>Service providers</a>
@@ -66,8 +68,12 @@ dl{margin:16px 0 0}dl div{display:grid;grid-template-columns:minmax(105px,29%) m
 <span class="bookmark" id="controller" aria-hidden="true"></span><span class="bookmark" id="children" aria-hidden="true"></span><span class="bookmark" id="contact" aria-hidden="true"></span>
 <h2>Who is responsible for your data?</h2>
 <p>CVETNA GALERIYA Ltd operates Backgammon Clash under the Swipe Games brand. In this document, “we” and “us” mean this operator.</p>
-<dl><div><dt>Country</dt><dd>Bulgaria</dd></div>
-<div><dt>Contact</dt><dd><a href="mailto:tzveta675@gmail.com">tzveta675@gmail.com</a></dd></div></dl>
+<dl class="operator-details">
+<div><dt>Registered address</dt><dd>Vazrazhdane District, Serdika Residential Complex, Block 15A, Entrance B, Floor 4, Apartment 30, 1000 Sofia, Bulgaria</dd></div>
+<div><dt>Company ID (EIK)</dt><dd>204862534</dd></div>
+<div><dt>VAT number</dt><dd>BG204862534</dd></div>
+<div><dt>Email</dt><dd><a href="mailto:tzveta675@gmail.com">tzveta675@gmail.com</a></dd></div>
+</dl>
 <p>We are the controller for the game data described here. The app may be listed on your device as Backgammon. This notice covers Backgammon Clash on Android and iOS, the three legal pages for this game and support requests. A platform or provider can also control data it processes for its own purposes.</p>
 <p>The game is for adults who are at least 18 and meet any higher local age requirement. If you think a minor has used the game, contact us so we can investigate and take appropriate action.</p>
 <aside class="box"><h3>Looking for a specific choice?</h3><p>Go to <a href="#delete-account">account deletion</a>, <a href="#choices">privacy rights</a> or <a href="#ads">ad settings</a>. You can use the deletion email even if you have uninstalled the game.</p></aside>
@@ -86,6 +92,11 @@ dl{margin:16px 0 0}dl div{display:grid;grid-template-columns:minmax(105px,29%) m
 <h3>Playing, matching and rewards</h3>
 <p>We receive actions from your device and other players, and generate records of rooms, participants, stakes, dice, moves, offers to double, connection status, outcomes, wins and losses. We use these to run matches, manage timeouts and reconnection, investigate unfair play, resolve disputes and prevent duplicate results. Some actions exist only during the session.</p>
 <p>We process account creation and activity times, level, XP, inventory, profile choices, reward history, task and event progress, mini-game results and virtual balances. We use these to apply game rules, including level requirements, event eligibility and reward limits.</p>
+<h3 id="regional-access">How we check your region</h3>
+<p>In versions with regional checks, the game contacts Cloudflare after you sign in and when it needs to refresh the check. Cloudflare uses the IP address of your internet connection to estimate your country and, in the United States, your state or territory. This check does not use GPS or request precise device location.</p>
+<p>The game sends Cloudflare a temporary code generated from your player ID and a new random value for each check. The code lets our game server verify that the result belongs to your account. The request does not include your actual player ID, username or sign-in token.</p>
+<p>Our software on Cloudflare returns a signed access decision. The game and our server on Unity use it to decide automatically whether you can start games, make purchases or buy another wheel spin. This check works independently of advertising and optional analytics. It does not change your account balance or settle a game.</p>
+<p>IP estimates can be wrong, especially on mobile networks or while travelling. If a restriction seems wrong, you can still access your account and settings and <a href="#choices">ask us to review it</a>. Tell us which feature was unavailable and when. You do not need to send your exact location.</p>
 <h3>Purchases</h3>
 <p>Where purchasing is enabled, the store handles payment. We process your player ID, product, order reference, purchase verification token or receipt, time, grant and refund status. For Google Play, we use the token to check the order and retain a derived reference to prevent duplicate credits. The game does not ask for your payment card number.</p>
 <h3>Service and support</h3>
@@ -106,7 +117,7 @@ dl{margin:16px 0 0}dl div{display:grid;grid-template-columns:minmax(105px,29%) m
 <p>Where EU or UK data protection rules apply, we use the following legal grounds for the purposes described above.</p>
 <ul>
 <li><strong>Providing the service you request.</strong> Creating the player account, connecting opponents, showing the in-game profile, saving progress, handling orders, applying game rules and delivering requested rewards are necessary to perform our agreement with you.</li>
-<li><strong>Legitimate interests.</strong> We have an interest in keeping play secure and reliable, investigating errors or abuse, preventing duplicate credits, resolving disputes and handling general enquiries. We weigh these needs against your rights and use this basis only where permitted.</li>
+<li><strong>Legitimate interests.</strong> We have an interest in applying regional limits on gameplay and purchases, keeping play secure and reliable, investigating errors or abuse, preventing duplicate credits, resolving disputes and handling general enquiries. We weigh these needs against your rights and use this basis only where permitted.</li>
 <li><strong>Consent.</strong> We rely on your permission for optional gameplay analytics, personalized advertising and storage or other uses that require it. You can withdraw permission at any time without affecting earlier lawful processing.</li>
 <li><strong>Legal obligations.</strong> We may need records to meet accounting, tax, consumer protection and privacy obligations or to respond to lawful orders.</li>
 </ul>
@@ -117,11 +128,12 @@ dl{margin:16px 0 0}dl div{display:grid;grid-template-columns:minmax(105px,29%) m
 <h2>Who receives information?</h2>
 <ul>
 <li><a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">Unity</a> provides authentication, multiplayer connections, cloud storage, server functions and related technical services.</li>
+<li><a href="https://www.cloudflare.com/privacypolicy/">Cloudflare</a> processes network information and the temporary code for the <a href="#regional-access">regional access check</a>.</li>
 <li><a href="https://policies.google.com/privacy">Google</a> provides Google Play, Play Games, AdMob, consent tools, email and, in enabled builds, <a href="https://firebase.google.com/support/privacy">Firebase services</a>. Ad technology providers may also receive information as described in the applicable privacy form.</li>
 <li><a href="https://www.apple.com/legal/privacy/">Apple</a> handles iOS distribution and platform services. Store features depend on the version and country.</li>
 <li><a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub</a> hosts these policy pages and logs visitor IP addresses for security. The pages themselves add no advertising tags or analytics scripts.</li>
 </ul>
-<p>We may provide necessary records to professional advisers, regulators or courts to meet legal duties, protect players or address claims. An advertiser’s site or app has its own privacy practices when you follow its link.</p>
+<p>We may provide necessary records to professional advisers, regulators or other competent authorities to meet legal duties, protect players or address claims. An advertiser’s site or app has its own privacy practices when you follow its link.</p>
 <p>We expect providers processing data on our behalf to follow our instructions and protect it in line with this notice and applicable data protection requirements. Providers acting independently explain their own purposes and controls in their policies linked above.</p>
 <h3>International transfers</h3>
 <p>These providers may process information in other countries, including the United States. Where a transfer requires protection, safeguards depend on the recipient and destination. For transfers outside the European Economic Area, relevant protections may include an adequacy decision by the European Commission or standard contractual clauses with the recipient. Different rules may apply to UK transfers. Contact us for details or a copy of applicable safeguards.</p>
@@ -131,6 +143,7 @@ dl{margin:16px 0 0}dl div{display:grid;grid-template-columns:minmax(105px,29%) m
 <h2>How long records remain</h2>
 <p>We keep the active profile and game state so you can return to play. A one-time ticket for switching eligible purchases to a linked player is valid for up to seven days. Uninstalling the app alone does not close the account. Temporary session data lasts for the connection and any recovery period. Separate records can outlast the session.</p>
 <ul>
+<li>The app reuses a verified regional decision in memory for up to eight minutes. The server accepts a signed decision for up to ten minutes from issue. Our code running on Cloudflare does not write the IP address, temporary code or location to a log or database. Cloudflare may process technical records for its own operational and security purposes as described in its privacy policy.</li>
 <li>After deletion, some records can remain under a player ID, including a deletion marker, match settlements, transaction references and purchase or refund records. We use them to preserve other players’ results, reconcile charges, prevent repeat claims, deal with disputes and meet recordkeeping duties. A coded identifier can still be personal data.</li>
 <li>We keep support messages to handle requests and related follow-up. We keep diagnostic and security records to investigate problems and protect the service.</li>
 <li>Retention depends on whether an account is active, whether a match, support case or payment dispute remains open, applicable refund or chargeback windows and the legal periods for accounting records and claims. Contact us for the criteria that apply to a particular record.</li>
