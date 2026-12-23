@@ -50,7 +50,7 @@ dl{margin:16px 0 0}dl div{display:grid;grid-template-columns:minmax(105px,29%) m
 <div class="kicker">Swipe Games</div>
 <h1>Cookies &amp; device storage</h1>
 <p class="lead">What these pages store, what the mobile game remembers and how to manage ad choices without losing a guest account.</p>
-<div class="tags"><strong>18+</strong><span>Higher local age limits apply</span><span>Effective 20 December 2026 · Revision 2</span></div>
+<div class="tags"><strong>18+</strong><span>Higher local age limits apply</span><span>Effective 23 December 2026 · Revision 3</span></div>
 </div></div></header>
 <main class="wrap grid"><aside class="rail" aria-label="Contents"><p>On this page</p><div>
 <a href="#pages"><span aria-hidden="true">01</span>These pages</a>
@@ -79,7 +79,8 @@ dl{margin:16px 0 0}dl div{display:grid;grid-template-columns:minmax(105px,29%) m
 <h3>Signing in and playing</h3>
 <p>Unity Authentication uses identifiers and session credentials so the game can recognize your player and reconnect to online services. A session can expire or be refreshed. A saved sign-in credential may persist between sessions until removed or invalidated. Pending action references can remain until a purchase, transfer or reward has been reconciled or the record is cleared.</p>
 <h3 id="regional-access">Regional access</h3>
-<p>Where enabled, the game keeps a verified regional access decision in memory for up to eight minutes. If the check is unavailable, the game can reuse a temporary result for up to one minute before trying again. This check does not set a browser cookie. See <a href="backgammon-clash-privacy-policy.html#regional-access">how Cloudflare helps us check your region</a>.</p>
+<p>The game can store a per-account read timestamp for Unity account notices so that notices you have already read do not keep appearing.</p>
+<p>The game keeps the current player’s regional access decision in memory for this launch. It checks again at the next launch or for a different account. This does not set a browser cookie. See <a href="backgammon-clash-privacy-policy.html#regional-access">how Cloudflare helps us check your region</a>.</p>
 <h3>Preferences</h3>
 <p>Settings such as music, sound effects, vibration and automatic rolling can persist between launches until you change them or clear the relevant app data. Other local records help the game remember tutorials and notifications you have seen.</p>
 <h3>Privacy choices</h3>
@@ -92,7 +93,11 @@ dl{margin:16px 0 0}dl div{display:grid;grid-template-columns:minmax(105px,29%) m
 <p>When permitted, the ad service may preload an offer and use advertising or app identifiers, device information, local caches and interaction records. Uses can include ad delivery, frequency limits, measurement, personalization where allowed and fraud prevention. An advertising identifier can remain available until the device changes it or you restrict or delete it. Cached material is managed by the app, provider and operating system.</p>
 <p>Ads or websites you open from them may also use browser cookies. See <a href="https://policies.google.com/technologies/partner-sites">how Google processes partner data</a> and <a href="https://policies.google.com/technologies/cookies">Google’s explanation of cookie purposes and lifetimes</a>. Other partners may be listed in the privacy form.</p>
 <h3>Google Analytics for Firebase</h3>
-<p>Ordinary builds currently have Firebase Analytics collection turned off. In enabled test builds, with permission, Firebase can use an app instance identifier and local event records to measure how people use the game and diagnose problems. The identifier may persist across sessions until reset. Withdrawing permission stops future optional collection under that choice. Prior records are subject to the <a href="backgammon-clash-privacy-policy.html#retention">retention rules</a>.</p>
+<p>Optional gameplay analytics are off by default on a new installation. A saved opt-in can allow automatic events before the next privacy check. If you agree through Google’s privacy form or the game’s separate analytics question, Firebase can use an app instance identifier and local event records to measure how people use the game. Those records can persist across sessions. You can withdraw your choice in <strong>Settings → Privacy Settings</strong> where available.</p>
+<h3>Crash reports</h3>
+<p>Firebase Crashlytics can store technical reports locally after a crash. The game remembers your separate choice about sending reports. If you agree, crash details, device information and installation identifiers can be sent to Google for diagnosis. If you decline, the game asks the SDK to discard pending reports. You can change this choice in <strong>Settings → Crash reports</strong> when available.</p>
+<h3>Game configuration</h3>
+<p>Firebase Remote Config can store settings locally and use a Firebase installation ID to deliver version, matchmaking and reward settings. This identifier can persist across launches. These operational settings work separately from analytics and crash sharing. See the <a href="backgammon-clash-privacy-policy.html#retention">retention rules</a> for information about stored records.</p>
 </section>
 <section id="controls">
 <h2>How to change your choices</h2>
