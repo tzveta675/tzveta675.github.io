@@ -50,7 +50,7 @@ dl{margin:16px 0 0}dl div{display:grid;grid-template-columns:minmax(105px,29%) m
 <div class="kicker">Swipe Games</div>
 <h1>Privacy Policy</h1>
 <p class="lead">How your guest account, public profile, matches and purchases work, what other players see and how to delete your account.</p>
-<div class="tags"><strong>18+</strong><span>Higher local age limits apply</span><span>Effective 24 December 2026 · Revision 4</span></div>
+<div class="tags"><strong>18+</strong><span>Higher local age limits apply</span><span>Effective 24 December 2026 · Revision 5</span></div>
 </div></div></header>
 <main class="wrap grid"><aside class="rail" aria-label="Contents"><p>On this page</p><div>
 <a href="#operator"><span aria-hidden="true">01</span>Who we are</a>
@@ -85,7 +85,8 @@ dl{margin:16px 0 0}dl div{display:grid;grid-template-columns:minmax(105px,29%) m
 <p>On supported Android devices, Google Play Games may sign you in under your Google settings. If you link the game, Google and Unity exchange sign-in information such as a one-time code and a Play Games identifier. This helps recover your player account. We do not receive your Google password. Account recovery options differ by device. Apple account linking is currently unavailable in the iOS version.</p>
 <p>Choose a nickname. Avoid using your real name, email or phone number. We check usernames for abusive or misleading language when you choose a name. Where reporting is available, a player can flag an opponent’s username during a match. We can store the reported name, account references and time of the report privately to investigate it. A flag by itself does not ban anyone. Contact us if you think a name has been rejected in error.</p>
 <p>Unity can provide account notices with case information and appeal instructions. To show unread notices, the game can save when you last marked them as read for that account.</p>
-<aside class="box warm"><h3>What opponents can see</h3><p>Your chosen username, avatar, frame, dice, level, country flag if shown, selected match statistics and reactions can be visible to other players. Avoid real names, contact details or anything private in your username. Other people can take screenshots.</p></aside>
+<aside class="box warm"><h3>What other players can see</h3><p>Your chosen username, avatar, frame, dice, level, country flag if shown, selected match statistics and reactions can be visible to other players. Avoid real names, contact details or anything private in your username. Other people can take screenshots.</p></aside>
+<p>Unity uses a game account ID to connect you to a match, restore your connection and record the result. Your game ID, nickname, avatar ID, country code and level can be visible through Unity’s session service to other players, including players who have not joined your match. Your game ID is separate from your Google account.</p>
 <p>Playing a match involves sharing game actions, board state, timing and session identifiers with the other client and game services. You may face a computer-controlled opponent with a simulated profile. See the <a href="backgammon-clash-terms-of-service.html#matches">match rules</a>.</p>
 </section>
 <section id="records">
@@ -115,6 +116,7 @@ dl{margin:16px 0 0}dl div{display:grid;grid-template-columns:minmax(105px,29%) m
 <h3>Crash reports</h3>
 <p>After an unexpected closure, the game may keep a report on your device. On a later launch, it can ask in the lobby whether to send that report and future reports to Google Firebase Crashlytics. You can play either way. If you decline, the game asks the SDK to discard unsent reports. You can change this separate choice in <strong>Settings → Crash reports</strong> when available. Withdrawing stops future submissions under that choice.</p>
 <p>Reports help us find and fix faults. They can contain the error and technical call stack, diagnostic data from memory, device model, operating system, app version, installation identifiers, game screen and build environment. We do not intentionally add your in-game name, player ID or payment details as report fields.</p>
+<p>Your Crash reports setting controls reports sent to Firebase Crashlytics. Other services we use to run the game, process purchases or show ads may separately receive technical information about errors, crashes and performance.</p>
 <h3>Game settings and service delivery</h3>
 <p>When the game starts, Firebase Remote Config can use an installation identifier and app and device information to deliver settings such as the minimum supported version, matchmaking options and which reward offers are available. The game can use built-in defaults if the request fails. This works independently of optional analytics and crash reports.</p>
 <p>Turning off optional analytics does not stop the account, wallet and session processing needed to play. See <a href="backgammon-clash-cookies.html">Cookies &amp; device storage</a> for controls and details about these web pages.</p>
